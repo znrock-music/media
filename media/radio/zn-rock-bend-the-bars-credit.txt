@@ -1,0 +1,32 @@
+CREDIT LINE (copy this into your description, caption or stream panel)
+
+Music: ZN Rock - Bend the Bars · https://znrock-music.github.io/media/
+
+Longer version, if you want to say more:
+Music: ZN Rock - Bend the Bars (lyrics by ZN Rock, music made with AI tools) · https://znrock-music.github.io/media/
+
+Tagging the ZN Rock account instead of the link is fine. So is saying the name out loud on a stream.
+Using a video with a claim on it? See LICENSE.txt, "YOUTUBE CLAIMS".
+
+
+HOOK TIMES (full song, 3:01, about 96 BPM)
+
+0:00   Intro: turntable scratch, then the riff drops
+0:14   Verse 1 (rapped)
+0:47   Pre-chorus ("pacing like an animal...")
+0:56   Chorus 1: "Rattle the cage!"
+1:17   Verse 2 ("Funny thing about the cage, I built it bar by bar")
+1:37   Pre-chorus 2
+1:46   Chorus 2
+2:02   Breakdown: whispered "Turn the key", building to a scream
+2:20   "KICK IT OFF THE HINGES!"
+2:30   Final chorus drop: "Bent the bars! Busted the lock!"
+3:00   Hard stop (the song ends dead, no fade)
+
+
+THE CUTS IN THIS KIT (each one is a single unbroken piece of the released song)
+
+30s chorus            0:56.5 - 1:26.8   chorus 1 + the first verse-2 lines, ends after "never got far" (short fade)
+30s final chorus      2:29.5 - 3:01.5   one beat before the final chorus to the song's own hard stop
+60s chorus            0:56.5 - 1:57.0   chorus 1, verse 2, pre-chorus, chorus 2 up to "since I came of age" (short fade)
+60s build and drop    2:01.9 - 3:01.5   breakdown whisper -> scream -> final chorus drop at 0:28 into the cut -> hard stop
